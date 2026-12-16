@@ -1,6 +1,6 @@
 Variabel_input
-adalah variabel yang diinput buakn oleh proggramer tapi oleh yang akses seperti ( nama=input("masukan nama anda:") )
-Variabel_output 
+adalah variabel yang diinput buakn oleh proggramer tapi oleh yang akses.
+### Variabel_output 
 adalah variabel yang menampilkan ke monitor seperti ( print() )
 ### 1.code
 ```python
