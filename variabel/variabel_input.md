@@ -1,4 +1,4 @@
-Variabel_input
+### Variabel_input
 adalah variabel yang diinput buakn oleh proggramer tapi oleh yang akses.
 ### Variabel_output 
 adalah variabel yang menampilkan ke monitor seperti ( print() )
