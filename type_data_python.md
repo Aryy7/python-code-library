@@ -23,3 +23,19 @@ terdiri dari:
    lulus = True
    hujan = False
 ```
+### Pembuktian Sifat *Immutable* (Kenapa di VS Code Outputnya Berubah?)
+
+Tipe data primitif bersifat **immutable**, artinya isi kotak di memori tidak bisa diganti. Saat kita menulis ulang variabel di VS Code, Python tidak mengubah angka lamanya, melainkan **membuat kotak baru di memori dan memindahkan label variabelnya**.
+
+```python
+no = 1
+print(no)      # Output: 1
+print(id(no))  # Alamat memori kotak pertama
+
+no = 2         # Variabel 'no' pindah menunjuk ke kotak baru berisi 2
+print(no)      # Output: 2
+print(id(no))  # Alamat memorinya BERBEDA (bukti bikin objek baru, bukan mengubah yang lama)
+```
+```python
+   python(type(nama_var) #akan memprint type data dari variabel tsb
+```
