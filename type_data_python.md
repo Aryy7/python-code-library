@@ -14,12 +14,15 @@ terdiri dari:
    tinggi= 175.6
 ```
 ```python
-4. string: type data yang memuat huruf atau kalimat dan diapit tanda ("...")atau ('')
+4. string: type data yang memuat huruf atau kalimat dan diapit tanda ("...")atau ('')untuk lebih dr 1 baris("""....""")('''....''')
    nama = "Budi"
    pesan = 'Belajar Python'
 ```
 ```python
 5. boolean: untuk menyimpan nilai kebenaran logika, hanya memiliki 2 nilai yaitu('True')atau('False')
+   1) Nilai yang sudah didefinisikan bernilai salah atau kosong: None dan False.
+   2) Angka nol dari semua tipe numerik: 0, 0.0, 0j, Decimal(0), Fraction(0,1).
+   3) Urutan (sequence) dan koleksi (collection) yang kosong: “”, (), {}, set(), range(0). 
    lulus = True
    hujan = False
 ```
