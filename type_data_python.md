@@ -1,0 +1,25 @@
+### type data python.
+ada 2 jenis yaitu primitif dan collection.
+### primitif.
+terdiri dari:
+```python
+1. integer:type data yang memuat bilangan bukat dari negatif,nol, atau positif tanpa koma,(-999,0,1,999)
+   umur= 18
+   kelas= 12
+   harga= 1000000
+```
+```python
+2. float : type data yang memuat bilangan desimal,(1.0,2.0,1.999,9.65E+1,3.14)
+   harga= 190000.0
+   tinggi= 175.6
+```
+```python
+4. string: type data yang memuat huruf atau kalimat dan diapit tanda ("...")atau ('')
+   nama = "Budi"
+   pesan = 'Belajar Python'
+```
+```python
+5. boolean: untuk menyimpan nilai kebenaran logika, hanya memiliki 2 nilai yaitu('True')atau('False')
+   lulus = True
+   hujan = False
+```
