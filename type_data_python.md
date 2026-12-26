@@ -34,9 +34,7 @@ atau dengan slicing atau memotong angka yang diamsukan dari urutan terdepan.
    3) Urutan (sequence) dan koleksi (collection) yang kosong: “”, (), {}, set(), range(0). 
    lulus = True
    hujan = False
-```
 ### Pembuktian Sifat *Immutable* (Kenapa di VS Code Outputnya Berubah?)
-
 Tipe data primitif bersifat **immutable**, artinya isi kotak di memori tidak bisa diganti. Saat kita menulis ulang variabel di VS Code, Python tidak mengubah angka lamanya, melainkan **membuat kotak baru di memori dan memindahkan label variabelnya**.
 
 ```python
