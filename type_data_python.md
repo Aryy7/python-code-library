@@ -22,6 +22,11 @@ dan anda bisa memprint satu huruf string dengan indexing, yang dimulai dari angk
    print(x[0])
    output
    b
+atau dengan slicing atau memotong angka yang diamsukan dari urutan terdepan.
+   nama="budi"
+   print(nama[2:])
+   output
+   di
 ```
 5. boolean: untuk menyimpan nilai kebenaran logika, hanya memiliki 2 nilai yaitu('True')atau('False')
    1) Nilai yang sudah didefinisikan bernilai salah atau kosong: None dan False.
