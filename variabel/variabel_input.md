@@ -1,11 +1,12 @@
 ### Variabel_input
-adalah variabel yang diinput buakn oleh proggramer tapi oleh yang akses.
+adalah variabel yang diinput buakn oleh proggramer tapi oleh yang akses dan standarnya string jadi kalo ingin buat variabel input untuk menghitung angka berikan int.
 ### Variabel_output 
 adalah variabel yang menampilkan ke monitor seperti ( print() )
 ### 1.code
 ```python
-nama=input("masukan nama anda:")
-print(nama)
+pemasukan=int(input("masukan nominal pemasukan="))
+pengeluaran1=int(input("masukan nominal pengeluaran="))
+pengeluaran2=int(input("masukan nominal pengeluaran="))
 ```
 ### 2.output
 ```
