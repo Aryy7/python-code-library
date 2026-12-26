@@ -3,7 +3,7 @@ ada 2 jenis yaitu primitif dan collection.
 ### primitif.
 terdiri dari:
 ```python
-1. integer:type data yang memuat bilangan bukat dari negatif,nol, atau positif tanpa koma,(-999,0,1,999)
+1. integer:type data yang memuat bilangan bulat dari negatif,nol, atau positif tanpa koma,(-999,0,1,999)
    umur= 18
    kelas= 12
    harga= 1000000
@@ -17,8 +17,12 @@ terdiri dari:
 4. string: type data yang memuat huruf atau kalimat dan diapit tanda ("...")atau ('')untuk lebih dr 1 baris("""....""")('''....''')
    nama = "Budi"
    pesan = 'Belajar Python'
+dan anda bisa memprint satu huruf string dengan indexing, yang dimulai dari angka 0
+   nama= "budi"
+   print(x[0])
+   output
+   b
 ```
-```python
 5. boolean: untuk menyimpan nilai kebenaran logika, hanya memiliki 2 nilai yaitu('True')atau('False')
    1) Nilai yang sudah didefinisikan bernilai salah atau kosong: None dan False.
    2) Angka nol dari semua tipe numerik: 0, 0.0, 0j, Decimal(0), Fraction(0,1).
